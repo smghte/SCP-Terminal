@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SCP Terminal - SITE-19</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <h2 class="sidebar-title">SCP DATABASE</h2>
+            <div class="input-section">
+                <input type="text" id="titleInput" placeholder="SCP Title" class="input-field">
+                <textarea id="descriptionInput" placeholder="Description..." class="input-field textarea"></textarea>
+                <button id="saveBtn" class="save-btn">SAVE ENTRY</button>
+            </div>
+            <div class="entries-list" id="entriesList">
+                <!-- Entries will be added here -->
+            </div>
+        </div>
+
+        <!-- Main Display -->
+        <div class="main-content">
+            <div class="header">
+                <h1 id="mainTitle">SITE-19</h1>
+                <p id="mainDescription" class="description">Secure Containment Procedures Database</p>
+            </div>
+            <div class="content-area" id="contentArea">
+                <p class="placeholder">Enter your SCP data in the terminal to begin...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
